@@ -1,5 +1,5 @@
 {
-  "spider": "http://w.junce.dpdns.org/PandaQ261207c.png;md5;5385def0705ac4c16cb7b5d4ea5b28ac",
+  "spider": "http://w.junce.dpdns.org/pandaQ1213.png;md5;‎0EEBCCA071D23B7748C3E1B7F921D859‎",
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
   "wallpaper": "https://深色壁纸.xxooo.cf/",
   "logo": "http://w.junce.dpdns.org/fm.gif",
@@ -102,18 +102,11 @@
       }
     },
     {
-      "key": "蔬菜",
-      "name": "🫛┃蔬菜┃APP",
-      "type": 3,
-      "api": "csp_AppGet",
-      "ext": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt|88689667dce61725"
-    },
-    {
       "key": "csp_Jpys",
       "name": "🥇️┃金牌┃影视",
       "type": 3,
       "api": "csp_Jpys",
-      "ext": "https://y2s52n7.com"
+      "ext": "https://m.vv3nwjk.com"
     },
     {
       "key": "荐片",
